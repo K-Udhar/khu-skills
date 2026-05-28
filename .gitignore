@@ -1,0 +1,12 @@
+# API keys — never commit
+skills/*/config.json
+
+# Runtime state — machine-specific
+skills/*/state/
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db

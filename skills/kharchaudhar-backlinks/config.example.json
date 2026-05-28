@@ -1,0 +1,56 @@
+{
+  "_readme": "Copy this file to config.json and fill in your values. config.json is gitignored — never commit it.",
+
+  "siteUrl": "https://kharchaudhar.com",
+  "siteName": "KharchaUdhar",
+  "siteCredentials": "Built by ex-ICICI Bank, Paytm, and DMI Finance lending professionals",
+
+  "tools": [
+    { "id": "emi-calculator",             "name": "EMI Calculator",               "path": "/tools/emi-calculator/" },
+    { "id": "eligibility-checker",        "name": "Loan Eligibility Checker",     "path": "/tools/eligibility-checker/" },
+    { "id": "fire-calculator",            "name": "Family Retirement/FIRE Calculator", "path": "/tools/fire-calculator/" },
+    { "id": "credit-card-comparison",     "name": "Credit Card Comparison Tool",  "path": "/tools/credit-card-comparison/" },
+    { "id": "reward-milestone-calculator","name": "Reward Milestone Calculator",  "path": "/tools/reward-milestone-calculator/" },
+    { "id": "part-payment-calculator",    "name": "Part Payment Calculator",      "path": "/tools/part-payment-calculator/" }
+  ],
+
+  "topicClusters": [
+    "personal loan India",
+    "EMI calculator",
+    "loan eligibility CIBIL FOIR",
+    "FIRE retirement India",
+    "credit card comparison India",
+    "debt consolidation loan",
+    "balance transfer personal loan",
+    "part prepayment interest saving"
+  ],
+
+  "competitorDomains": [
+    "bankbazaar.com",
+    "paisabazaar.com",
+    "freefincal.com",
+    "basunivesh.com",
+    "safalniveshak.com",
+    "etmoney.com",
+    "groww.in/blog",
+    "goodreturns.in"
+  ],
+
+  "widgetTargets": [
+    { "name": "BLOG_NAME", "url": "https://example.com", "audience": "describe their readers", "preferredTool": "EMI | FIRE | Eligibility | Part Payment | Credit Card | Retirement" }
+  ],
+
+  "rssTargets": [
+    { "name": "RSS_TARGET_NAME", "url": "https://example.com/feed/" }
+  ],
+
+  "outreachSenderDomain": "outreach.kharchaudhar.com",
+
+  "pressPulseApiKey": "YOUR_PRESSPULSE_API_KEY",
+  "hunterApiKey": "YOUR_HUNTER_IO_API_KEY",
+
+  "humanReviewThreshold": {
+    "domainRating": 50,
+    "note": "Manually review pitches to sites with DR >= 50 before sending"
+  }
+}
